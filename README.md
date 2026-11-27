@@ -23,6 +23,7 @@ clone @ base commit -> baseline suite (all pass) -> LLM ideation (12 candidates)
 Python 3.10+, Git, **Docker (running)**, `less` (click's pager tests need it: `sudo apt-get install -y less`),
 an Anthropic API key (read from the environment, never committed).
 
+
 ## Run
 ```bash
 python -m venv .venv && source .venv/bin/activate
