@@ -1,5 +1,6 @@
 # Coding Task Factory (Innodata AI Hackathon, Track 1)
 
+
 An automated pipeline that reads `pallets/click` at a pinned release commit and **continuously produces realistic
 feature-development task packages in Harbor 0.25.x format** - no hand-written tasks.
 
