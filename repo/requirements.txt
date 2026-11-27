@@ -1,0 +1,7 @@
+anthropic>=0.40
+typer>=0.12
+pydantic>=2.5
+pytest>=8
+streamlit>=1.35
+reportlab>=4
+harbor==0.25.*

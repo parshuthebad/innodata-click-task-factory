@@ -1,0 +1,7 @@
+.work/
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+logs/llm_calls.jsonl
